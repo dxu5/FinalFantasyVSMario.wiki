@@ -1,8 +1,8 @@
-Welcome to the TimeAttackMario wiki!
+Welcome to the FinalFantasyVSMario wiki!
 
-# TimeAttackMario Design Documents
+# FinalFantasyVSMario Design Documents
 
-[TimeAttackMario Live](https://basil-mern.herokuapp.com/)
+[FinalFantasyVSMario Live](https://basil-mern.herokuapp.com/)
 
 + [Background and Overview](background-and-overview)
 + [Functionality and MVP](functionality-and-mvps)
